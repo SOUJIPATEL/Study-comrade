@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task 9</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    body {
+      background-color:skyblue;
+      text-align: center;
+    }
+
+    .title {
+      margin-top: 20px;
+      color: #333;
+      text-transform: uppercase;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .box {
+      width: 300px;
+      height: 250px;
+      border: 2px solid #333;
+      margin: 5px;
+      background-image: url('https://tse1.mm.bing.net/th?id=OIF.M6kP%2b1%2bkqHuopV4AtxL2YQ&pid=Api&P=0&h=180');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      border-radius: 20px;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 100%;
+      transform: translate(-50%, -50%);
+      color:white;
+    }
+
+    .overlay button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background-color: violet;
+      color: black;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .overlay button:hover {
+      background-color:white;
+      color: #000;
+    }
+    .extra-section {
+      margin-top: 40px;
+    }
+
+    .extra-section input {
+      padding: 10px;
+      width: 250px;
+      border-radius: 5px;
+      border: 1px solid #aaa;
+      margin-bottom: 10px;
+    }
+
+    .extra-section input::placeholder {
+      color: gray;
+      font-style: italic;
+      opacity: 0.7;
+    }
+
+    .extra-section a {
+      display: inline-block;
+      padding: 10px 20px;
+      color: #fff;
+      background-color: #333;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background 0.3s ease;
+    }
+
+    .extra-section a:hover {
+      background-color: #555;
+    }
+
+    /* Pseudo-elements example */
+    .extra-section a::after {
+      content: " 🔗";
+      opacity: 0.6;
+      transform:0.3s;
+    }
+  </style>
+</head>
+<body>
+  <h1 class="title"> task 9 CSS Box Model</h1>
+
+  <div class="container">
+    <div class="box">
+      <div class="overlay">
+        <p>First Box</p>
+        <button>Click Me</button>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="overlay">
+        <p>Second Box</p>
+        <button>Read More</button>
+      </div>
+    </div>
+
+    <div class="box">
+      <div class="overlay">
+        <p>Third Box</p>
+        <button>Explore</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="extra-section">
+    <input type="text" placeholder="Enter your name" />
+    <br />
+  </div>
+</body>
+</html>
